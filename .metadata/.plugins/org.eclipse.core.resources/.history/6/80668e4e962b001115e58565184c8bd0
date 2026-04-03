@@ -1,0 +1,14 @@
+import java.util.Scanner;
+import java.util.Random;
+
+public class Sorteio {
+
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	Random rd = new Random();
+	int sortear = rd.nextInt();
+	System.out.println("Digite um número de 1 a  10");
+	int numero = sc.nextInt();
+	}
+
+}

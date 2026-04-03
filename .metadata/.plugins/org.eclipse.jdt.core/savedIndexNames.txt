@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\edbar\OneDrive\Documentos\estudo_pessoal\sorteio\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3086396801.index
+3428144845.index
